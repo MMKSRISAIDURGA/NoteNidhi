@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Note Nidhi - Sign In</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: rgb(248, 246, 246);
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height:100vh;
+    }
+   
+
+    .container {
+      background: rgb(223, 222, 222);
+      padding: 30px 20px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 320px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+      border: 1px solid #f5e9b2;
+      margin-top: 100px;
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .logo img {
+      height: 50px;
+      width: 70px;
+      border-radius: 50%;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 1.4rem;
+      margin-top: 8px;
+      margin-bottom: 20px;
+      font-weight: bold;
+      color: rgb(2,2,37);
+    }
+
+    input {
+      width: 100%;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      border: 1px solid #e2d686;
+      border-radius: 6px;
+      background: #fff;
+      color: #333;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    input::placeholder {
+      color: #a5942e;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: rgb(2,2,37);
+      color:#fff;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: rgb(12, 12, 69);
+    }
+
+    .footer-text {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #888;
+    }
+
+    .footer-text a {
+      color: #bfa500;
+      text-decoration: none;
+    }
+        form a{
+        text-decoration: none;
+        color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="Logo Design for NoteNidhi - Wordmark Style (3).png" alt="Node Dhi Logo">
+    </div>
+    <div class="title">Welcome to Note Nidhi</div>
+    <form>
+      <input type="text" placeholder="Student Name" required />
+      <input type="text" placeholder="Registration Number" required />
+      <input type="text" placeholder="Branch" required />
+      <input type="text" placeholder="Passed Out Year" required />
+      <input type="email" placeholder="Email" required />
+      <input type="password" placeholder="Password" required />
+      <button type="submit"><a href="index_stu.html">Sign In</a></button>
+    </form>
+    <div class="footer-text">
+      Don't have an account? <a href="#">Sign up now</a>
+    </div>
+  </div>
+</body>
+</html>
